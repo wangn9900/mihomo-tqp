@@ -45,6 +45,7 @@ const (
 	Mieru
 	AnyTLS
 	Sudoku
+	TQP
 )
 
 const (
@@ -212,6 +213,8 @@ func (at AdapterType) String() string {
 		return "AnyTLS"
 	case Sudoku:
 		return "Sudoku"
+	case TQP:
+		return "TQP"
 	case Relay:
 		return "Relay"
 	case Selector:
